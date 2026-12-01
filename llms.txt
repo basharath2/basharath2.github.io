@@ -6,10 +6,10 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 
 ## Domains
 
-- [IT Service Management](https://brivellis.com/domains/it-service-management/): Running IT services well, from ITIL® practices to an ISO/IEC 20000-1 service management system.
-- [Cybersecurity & Compliance](https://brivellis.com/domains/cybersecurity-compliance/): Building and evidencing a security programme that auditors and regulators can follow.
-- [Business Resilience](https://brivellis.com/domains/business-resilience/): Keeping critical services running through disruption, from impact analysis to recovery.
-- [Governance & Risk](https://brivellis.com/domains/governance-risk/): How organisations decide, prioritise and stay in control as technology changes.
+- [IT Service Management](https://brivellis.com/domains/it-service-management/): Designing, running and improving the IT services people rely on, from the service catalogue to the service desk.
+- [Cybersecurity & Compliance](https://brivellis.com/domains/cybersecurity-compliance/): Protecting information and systems, and showing customers, auditors and regulators that the protection works.
+- [Business Resilience](https://brivellis.com/domains/business-resilience/): Keeping critical services running through disruption, and recovering them within limits agreed in advance.
+- [Governance & Risk](https://brivellis.com/domains/governance-risk/): How organisations set direction, decide, take risk on purpose and stay in control as technology changes.
 
 ## Free kits
 
