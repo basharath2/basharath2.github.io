@@ -49,6 +49,14 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 - [Seven Decisions Before Scaling AI](https://brivellis.com/downloads/brivellis-seven-decisions-before-scaling-ai.pdf): An executive guide to ownership, value, data, risk, operating model, adoption, and measurement.
 - [Operational Resilience Leadership Playbook](https://brivellis.com/downloads/brivellis-operational-resilience-playbook.pdf): A structured approach to critical services, dependencies, scenarios, recovery, and continuous learning.
 
+## Reference
+
+- [ISO/IEC 27001: what it is, how certification works, and where to start](https://brivellis.com/guides/iso-iec-27001/): ISO/IEC 27001:2022 in plain words: what it covers, who it is for, how certification works, the common misreadings, and free templates to start with.
+- [ISO/IEC 20000-1: what it is, how certification works, and where to start](https://brivellis.com/guides/iso-iec-20000-1/): ISO/IEC 20000-1:2018 in plain words: what a service management system covers, how certification works, the common misreadings, and free templates.
+- [ISO 22301: what it is, how certification works, and where to start](https://brivellis.com/guides/iso-22301/): ISO 22301:2019 in plain words: what a business continuity management system covers, how certification works, the common misreadings, and free templates.
+- [NIST CSF 2.0: what it is, how organisations use it, and where to start](https://brivellis.com/guides/nist-csf-2-0/): NIST Cybersecurity Framework 2.0 in plain words: the six functions, profiles and tiers, how it relates to ISO/IEC 27001, and free templates to start.
+- [GRC glossary](https://brivellis.com/glossary/): 54 terms. Plain definitions of GRC terms used with ISO/IEC 27001, ISO/IEC 20000-1, ISO 22301, ISO/IEC 42001, NIST CSF 2.0 and the EU AI Act. Free, no sign-up.
+
 ## Open GRC Index
 
 > A free, sourced index of open GRC resources, alphabetical and never ranked. Entries marked House are made by Brivellis. Full data (CC BY 4.0): https://brivellis.com/open-grc-index/index.json
