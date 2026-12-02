@@ -1,7 +1,7 @@
 :HL["/_next/static/chunks/1hu9h-e2es30k.css","style"]
-:HL["/_next/static/chunks/323wvgtfzc5gv.css","style"]
+:HL["/_next/static/chunks/135e66zasf3pv.css","style"]
 :HL["/_next/static/chunks/1yp6cy1axxw0a.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"open-grc-index","h":96,"c":"$Q2"}]]
-0:{"b":"zc3RPK5KpygOcpMH2UEf7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"J-cuC6EhV3QYGyRVRPx95","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
