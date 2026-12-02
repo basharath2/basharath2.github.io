@@ -4,4 +4,4 @@
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"editorial-standards","h":96,"c":"$Q2"}]]
-0:{"b":"jYu58eJQDyoipBaFSipPw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"MyVwg8TeQKRu7vmCIz-J6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
