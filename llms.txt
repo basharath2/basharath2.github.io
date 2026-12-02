@@ -81,6 +81,10 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 - [SMS in Practice (free course)](https://brivellis.com/open-grc-index/sms-in-practice-course/) (House): Free course. 26 short lessons that implement a service management system step by step with the SMS Starter Kit.
 - [SMS Starter Kit for ISO/IEC 20000-1:2018](https://brivellis.com/open-grc-index/sms-starter-kit-iso20000/) (House): Free template or kit. 17 templates and worked examples for a service management system, from a scope statement to a workbook with a service catalogue.
 
+## For trainers and educators
+
+- [Teach with Brivellis kits and courses](https://brivellis.com/resources/for-trainers/): trainers, training firms and universities may teach with the free kits and courses in free or paid classes; learners download their own copy; credit Brivellis with a link.
+
 ## Articles
 
 - [All insights](https://brivellis.com/insights/) (RSS: https://brivellis.com/feed.xml)
