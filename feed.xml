@@ -6,7 +6,15 @@
     <atom:link href="https://brivellis.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical insights and The Brivellis Briefing on IT Service Management, Cybersecurity &amp; Compliance, Business Resilience and Governance &amp; Risk, for teams worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Brivellis Briefing, Issue 3 · 3 December 2026: When the AI is the incident</title>
+      <link>https://brivellis.com/newsletter/issue-03/</link>
+      <description>The Brivellis Briefing, issue 3: what a NIST workshop on incidents involving advanced AI found, five points for your incident process and a worked example.</description>
+      <category>The Brivellis Briefing</category>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://brivellis.com/newsletter/issue-03/</guid>
+    </item>
     <item>
       <title>ISO 27002 control attributes, explained</title>
       <link>https://brivellis.com/insights/iso-27002-control-attributes/</link>
