@@ -27,6 +27,7 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 - [ISO 22301 readiness checklist](https://github.com/brivellis/free-templates/releases/download/checklists-v1.0/Brivellis_Readiness_Checklist_ISO22301_v1.0.xlsx): Check your business continuity management system against clauses 4 to 10 in one Excel workbook, with evidence and a % ready heat map.
 - [NIST CSF 2.0 readiness checklist](https://github.com/brivellis/free-templates/releases/download/checklists-v1.0/Brivellis_Readiness_Checklist_NIST-CSF-2.0_v1.0.xlsx): All 106 NIST CSF 2.0 outcomes in one Excel workbook, with status, maturity, evidence and a % ready heat map.
 - [ISO/IEC 42001 readiness checklist](https://github.com/brivellis/free-templates/releases/download/checklists-v1.0/Brivellis_Readiness_Checklist_ISO42001-2023_v1.0.xlsx): Clauses 4 to 10 and all 38 Annex A controls in one Excel workbook, with status, maturity, evidence and a % ready heat map.
+- [Certificate and Crypto Inventory](https://github.com/brivellis/free-templates/releases/download/crypto-inventory-v1.0/Brivellis_Certificate_and_Crypto_Inventory_v1.0.xlsx): One Excel workbook for every TLS certificate and other use of cryptography, with owners, renewal method, flags and the evidence auditors usually ask for.
 
 ## Free courses
 
@@ -49,6 +50,7 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 - [ISO/IEC 20000-1 explained](https://brivellis.com/guides/iso-iec-20000-1/): What a service management system covers, how certification works and where to start.
 - [ISO 22301 explained](https://brivellis.com/guides/iso-22301/): What a business continuity management system covers, how certification works and where to start.
 - [NIST CSF 2.0 explained](https://brivellis.com/guides/nist-csf-2-0/): The six functions, profiles and tiers, how organisations use the framework, and where to start.
+- [47-day TLS certificates](https://brivellis.com/guides/tls-certificates-47-days/): What changes as public certificate lifetimes fall to 100 and then 47 days, what breaks first, and how to automate, record and evidence renewal.
 - [From Vision to Value](https://brivellis.com/downloads/brivellis-from-vision-to-value.pdf): A practical framework for connecting technology ambition, delivery, governance, and measurable outcomes.
 - [Seven Decisions Before Scaling AI](https://brivellis.com/downloads/brivellis-seven-decisions-before-scaling-ai.pdf): An executive guide to ownership, value, data, risk, operating model, adoption, and measurement.
 - [Operational Resilience Leadership Playbook](https://brivellis.com/downloads/brivellis-operational-resilience-playbook.pdf): A structured approach to critical services, dependencies, scenarios, recovery, and continuous learning.
