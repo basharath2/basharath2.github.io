@@ -6,7 +6,15 @@
     <atom:link href="https://brivellis.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical insights and The Brivellis Briefing on IT Service Management, Cybersecurity &amp; Compliance, Business Resilience and Governance &amp; Risk, for teams worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Risk appetite: how to write a statement your risk owners can actually use</title>
+      <link>https://brivellis.com/insights/risk-appetite-statement-worked-example/</link>
+      <description>What risk appetite means, how it differs from risk tolerance, and how to turn it into acceptance rules a risk owner can apply. With a worked example.</description>
+      <category>Governance &amp; Risk</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://brivellis.com/insights/risk-appetite-statement-worked-example/</guid>
+    </item>
     <item>
       <title>The Brivellis Briefing, Issue 3 · 3 December 2026: When the AI is the incident</title>
       <link>https://brivellis.com/newsletter/issue-03/</link>
