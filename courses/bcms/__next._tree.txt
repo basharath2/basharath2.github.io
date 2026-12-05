@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/1hu9h-e2es30k.css","style"]
-:HL["/_next/static/chunks/1rjbzq2c_kpl0.css","style"]
+:HL["/_next/static/chunks/2o0i8br10xhyn.css","style"]
 :HL["/_next/static/chunks/2wjmwq727xp9m.css","style"]
 :HL["/_next/static/chunks/083ov2ih1u827.css","style"]
 :HL["/_next/static/chunks/0mju5-kcpgn_x.css","style"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"bcms","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":131168,"c":"$Q2"}]]
-0:{"b":"ay3d0hy5jBrUATqG7BdVZ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"B3yRNCElw4v0qBQWzb116","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
