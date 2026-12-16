@@ -6,7 +6,15 @@
     <atom:link href="https://brivellis.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical insights and The Brivellis Briefing on IT Service Management, Cybersecurity &amp; Compliance, Business Resilience and Governance &amp; Risk, for teams worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>ISO/IEC 42001 documents: what the standard asks you to keep, clause by clause</title>
+      <link>https://brivellis.com/insights/iso-42001-documents-list/</link>
+      <description>The documents and records ISO/IEC 42001 asks for, clause by clause, which ones auditors often check first, and where a free kit covers each. No sign-up.</description>
+      <category>Governance &amp; Risk</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://brivellis.com/insights/iso-42001-documents-list/</guid>
+    </item>
     <item>
       <title>Risk appetite: how to write a statement your risk owners can actually use</title>
       <link>https://brivellis.com/insights/risk-appetite-statement-worked-example/</link>
