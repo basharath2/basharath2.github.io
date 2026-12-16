@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/096qoougel_am.css","style"]
-:HL["/_next/static/chunks/2j9tij8rrqubx.css","style"]
+:HL["/_next/static/chunks/2p0oxgcuhmz4e.css","style"]
 :HL["/_next/static/chunks/1_92boevj5snz.css","style"]
 :HL["/_next/static/chunks/0mju5-kcpgn_x.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"module","t":"d","k":"module-3-one-method-for-ai-risk-and-impact","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"aims","s":[]},"h":393312,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":262240,"c":"$Q2"}]]
-0:{"b":"5kXVWMDdZRN5dGUvRx5W3","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"FrRpVniTBi7aYL-R_ehX8","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
