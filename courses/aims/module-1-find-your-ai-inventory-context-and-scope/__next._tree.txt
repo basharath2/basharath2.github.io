@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"module","t":"d","k":"module-1-find-your-ai-inventory-context-and-scope","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"aims","s":[]},"h":393312,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":262240,"c":"$Q2"}]]
-0:{"b":"FrRpVniTBi7aYL-R_ehX8","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"zKNB67wrmzciPgQOV-lXl","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
