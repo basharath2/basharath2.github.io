@@ -13,7 +13,7 @@ Brivellis Technologies FZE LLC is an independent company. It is not affiliated w
 
 ## Free kits
 
-- [SMS Starter Kit for ISO/IEC 20000-1](https://brivellis.com/resources/iso-20000-starter-kit/): 17 editable files, with a worked example for every template, for a service management system.
+- [SMS Starter Kit for ISO/IEC 20000-1](https://brivellis.com/resources/iso-20000-starter-kit/): 19 editable files, with a worked example for every template and day-to-day operations registers, for a service management system.
 - [Cybersecurity Awareness Programme Kit](https://brivellis.com/resources/cybersecurity-awareness-kit/): 11 free, editable files for a planned security awareness programme, with the five pieces of evidence auditors ask for.
 - [BCMS Starter Kit for ISO 22301](https://brivellis.com/resources/bcms-starter-kit-iso-22301/): 14 free, editable files for an ISO 22301 BCMS, from business impact analysis to tested plans, with RTO and RPO checks built in.
 - [ISMS Starter Kit for ISO/IEC 27001:2022](https://brivellis.com/resources/isms-starter-kit-iso-27001/): 13 free, editable files for an ISO/IEC 27001:2022 ISMS, from scope to management review, with a 93-control SoA and a NIST CSF 2.0 crosswalk.
