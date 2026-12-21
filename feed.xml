@@ -6,7 +6,15 @@
     <atom:link href="https://brivellis.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical insights and The Brivellis Briefing on IT Service Management, Cybersecurity &amp; Compliance, Business Resilience and Governance &amp; Risk, for teams worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How to run a business continuity tabletop exercise: a 90-minute plan</title>
+      <link>https://brivellis.com/insights/business-continuity-tabletop-exercise/</link>
+      <description>One scenario, four timed injects, an observer and a report that turns findings into fixes. A run sheet you can use for your first exercise.</description>
+      <category>Business Resilience</category>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://brivellis.com/insights/business-continuity-tabletop-exercise/</guid>
+    </item>
     <item>
       <title>EU AI Act after the Omnibus: what moved and what didn&apos;t</title>
       <link>https://brivellis.com/insights/eu-ai-act-after-the-omnibus/</link>
