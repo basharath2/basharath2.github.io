@@ -6,7 +6,15 @@
     <atom:link href="https://brivellis.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>Practical insights and The Brivellis Briefing on IT Service Management, Cybersecurity &amp; Compliance, Business Resilience and Governance &amp; Risk, for teams worldwide.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>The Brivellis Briefing, Issue 4 · 23 December 2026: The EU AI Act moved, but it did not stop</title>
+      <link>https://brivellis.com/newsletter/issue-04/</link>
+      <description>The Brivellis Briefing, issue 4: what the EU AI Omnibus moved and what applies now, with a worked example of sorting an AI inventory by date.</description>
+      <category>The Brivellis Briefing</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <guid>https://brivellis.com/newsletter/issue-04/</guid>
+    </item>
     <item>
       <title>How to run a business continuity tabletop exercise: a 90-minute plan</title>
       <link>https://brivellis.com/insights/business-continuity-tabletop-exercise/</link>
