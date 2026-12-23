@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/096qoougel_am.css","style"]
 :HL["/_next/static/chunks/3-oqva4sdxazi.css","style"]
-:HL["/_next/static/chunks/41gpmy09j-qm0.css","style"]
+:HL["/_next/static/chunks/2jdx4msx_xbwr.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"transformation-momentum","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"insights","h":96,"c":"$Q2"}]]
-0:{"b":"QaESUb5iWgq5RBkyZdL_K","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"o7E_yAZqgv9zbjClpEOPD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
