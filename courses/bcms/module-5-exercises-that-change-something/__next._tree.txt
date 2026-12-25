@@ -1,10 +1,10 @@
-:HL["/_next/static/chunks/096qoougel_am.css","style"]
-:HL["/_next/static/chunks/2jdx4msx_xbwr.css","style"]
-:HL["/_next/static/chunks/3-oqva4sdxazi.css","style"]
-:HL["/_next/static/chunks/0mju5-kcpgn_x.css","style"]
+:HL["/_next/static/chunks/0ept64qyavvr-.css","style"]
+:HL["/_next/static/chunks/0wit6er_4nwf-.css","style"]
+:HL["/_next/static/chunks/2ampahcxnjahs.css","style"]
+:HL["/_next/static/chunks/11vsvjlpg6r59.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"module","t":"d","k":"module-5-exercises-that-change-something","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"bcms","s":[]},"h":393312,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":262240,"c":"$Q2"}]]
-0:{"b":"o7E_yAZqgv9zbjClpEOPD","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"gxXkQr87pZFCSJn-CbdSU","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
