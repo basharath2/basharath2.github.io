@@ -3,4 +3,4 @@
 :HL["/_next/static/chunks/3caoxrmm3p8d5.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"dkwGJ4D1TAIsDWe2twEvT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"YBKL8N2zVMNEYIpTx4-jH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
