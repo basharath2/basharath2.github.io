@@ -1,10 +1,10 @@
 :HL["/_next/static/chunks/11fr1qnrifxc-.css","style"]
-:HL["/_next/static/chunks/1fiii41shk-_b.css","style"]
-:HL["/_next/static/chunks/3caoxrmm3p8d5.css","style"]
+:HL["/_next/static/chunks/07uoegto94kp1.css","style"]
+:HL["/_next/static/chunks/1xmqdd-akwdh5.css","style"]
 :HL["/_next/static/chunks/11vsvjlpg6r59.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"module","t":"d","k":"module-1-context-scope-and-policy","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"course","t":"d","k":"bcms","s":[]},"h":393312,"c":"$Q3"}]]
 1:[["children",{"s":"courses","h":262240,"c":"$Q2"}]]
-0:{"b":"qFRQWaOuEt0bBaEFSAjcO","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"M6RqX79Yid6uUvgHIrk98","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
