@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/0ept64qyavvr-.css","style"]
+:HL["/_next/static/chunks/11fr1qnrifxc-.css","style"]
 :HL["/fonts/Manrope-VariableFont_wght.ttf","font",{"crossOrigin":"anonymous","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"gxXkQr87pZFCSJn-CbdSU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dkwGJ4D1TAIsDWe2twEvT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
